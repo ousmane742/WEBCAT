@@ -1,78 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <header class="header">
-        <div class="logo" id="logo">
-            <img src="Component 2.png" alt="Level Logo">
-        </div>
-        <nav class="navbar" id="navbar">
-            <ul class="nav-links">
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Contact Us</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <h2>Past in person classes</h2>
-    <div class="robo">
-        <button class="btn">Robotics</button>
-        <button class="btn">Jungle</button>
-        <button class="btn">Figma</button>
-    </div>
-
-    <h2>Past Online classes</h2>
-    <div class="robo">
-        <button class="bn">Programming</button>
-        <button class="bn">Algorithm</button>
-        <button class="bn">Python</button>
-    </div>
-
-    <h2>Hello Awesome people Please register below<br/>
-         in case you want to level up your skills</h2>
-    <div class="register">
-        <a href="register.html">
-            <button class="ok">Register</button>
-        </a>
-    </div>
-
-    <!-- Display submitted data here -->
-    <div id="submittedData" class="submitted-data"></div>
-
-    <script>
-        // Toggle navigation menu on logo click (for small screens)
-        const logo = document.getElementById('logo');
-        const navbar = document.getElementById('navbar');
-
-        logo.addEventListener('click', () => {
-            navbar.classList.toggle('active');
-        });
-
-        // Retrieve and display submitted data
-        const submittedData = JSON.parse(sessionStorage.getItem('registrationData'));
-        const submittedDataDiv = document.getElementById('submittedData');
-
-        if (submittedData) {
-            submittedDataDiv.innerHTML = `
-                <div class="data-container">
-                    ${submittedData.image !== 'No image uploaded' ? `<img src="${submittedData.image}" alt="Uploaded Image" class="uploaded-image">` : 'No image uploaded'}
-                    <div class="text-container">
-                        <p class="course">${submittedData.course}</p>
-                        <p class="motivation">${submittedData.motivation}</p>
-                    </div>
-                </div>
-            `;
-            submittedDataDiv.classList.add('has-data'); // Add class to show border
-        }
-
-        // Clear sessionStorage after displaying the data
-        sessionStorage.removeItem('registrationData');
-    </script>
-</body>
-</html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#24483c"><meta name="description" content="Explore hands-on technology classes and take the next step in your learning journey with Level."><title>Explore classes · Level</title><link rel="stylesheet" href="styles.css"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="header"><a class="brand" href="index.html" aria-label="Level home"><span class="brand-icon">l.</span>level<span class="brand-dot">/</span></a><nav aria-label="Main navigation"><a href="home.html">Explore classes</a><a class="nav-cta" href="register.html">Join the community <span aria-hidden="true">↗</span></a></nav></header><main id="main" class="catalog"><section class="catalog-hero"><div><p class="eyebrow"><span></span> THE LEARNING COLLECTION</p><h1>Stay curious.<br><em>Make your next move.</em></h1></div><p>From your first line of code to your next big idea. Explore our past classes and find what sparks your interest.</p></section><section class="course-section" aria-labelledby="in-person"><div class="section-heading"><h2 id="in-person">Out of the screen.<br>Into the classroom.</h2><span>PAST IN-PERSON CLASSES / 03</span></div><div class="course-grid"><a class="course-card robot" href="register.html?course=Robotics"><div class="course-art" aria-hidden="true"><span class="course-number">01 /</span><div class="course-symbol">[ : ]</div><span class="course-mode">In person</span></div><div class="course-info"><div><h3>Robotics</h3><p>Build something that moves.</p></div><span class="circle-arrow" aria-hidden="true">↗</span></div></a><a class="course-card jungle" href="register.html?course=Jungle"><div class="course-art" aria-hidden="true"><span class="course-number">02 /</span><div class="course-symbol">✳</div><span class="course-mode">In person</span></div><div class="course-info"><div><h3>Jungle</h3><p>Explore beyond the classroom.</p></div><span class="circle-arrow" aria-hidden="true">↗</span></div></a><a class="course-card figma" href="register.html?course=Figma"><div class="course-art" aria-hidden="true"><span class="course-number">03 /</span><div class="course-symbol">◒</div><span class="course-mode">In person</span></div><div class="course-info"><div><h3>Figma</h3><p>Turn your ideas into interfaces.</p></div><span class="circle-arrow" aria-hidden="true">↗</span></div></a></div></section><section class="course-section" aria-labelledby="online"><div class="section-heading"><h2 id="online">New skills.<br>From wherever you are.</h2><span>PAST ONLINE CLASSES / 03</span></div><div class="course-grid"><a class="course-card program" href="register.html?course=Programming"><div class="course-art" aria-hidden="true"><span class="course-number">04 /</span><div class="course-symbol">&lt;/&gt;</div><span class="course-mode">Online</span></div><div class="course-info"><div><h3>Programming</h3><p>Write your first lines of possibility.</p></div><span class="circle-arrow" aria-hidden="true">↗</span></div></a><a class="course-card algo" href="register.html?course=Algorithm"><div class="course-art" aria-hidden="true"><span class="course-number">05 /</span><div class="course-symbol">{ }</div><span class="course-mode">Online</span></div><div class="course-info"><div><h3>Algorithm</h3><p>Find a smarter way to solve it.</p></div><span class="circle-arrow" aria-hidden="true">↗</span></div></a><a class="course-card python" href="register.html?course=Python"><div class="course-art" aria-hidden="true"><span class="course-number">06 /</span><div class="course-symbol">Py</div><span class="course-mode">Online</span></div><div class="course-info"><div><h3>Python</h3><p>Start small. Build something useful.</p></div><span class="circle-arrow" aria-hidden="true">↗</span></div></a></div></section><section class="join-banner"><span class="banner-star" aria-hidden="true">✳</span><div><p class="eyebrow">YOUR NEXT CHAPTER</p><h2>Ready to level up?</h2><p>Bring your curiosity. Let’s build your skills together.</p></div><a class="button light" href="register.html">Register your interest <span>↗</span></a></section><section id="submittedData" class="submitted-data" aria-live="polite" hidden></section></main><footer><a class="footer-brand" href="index.html">level /</a><span>A little curiosity. A whole lot of possibility.</span><a href="home.html">Keep learning ↗</a></footer><script>
+try {
+ const data = JSON.parse(sessionStorage.getItem('registrationData'));
+ if (data) {
+  const box = document.getElementById('submittedData'); box.hidden = false;
+  const title = document.createElement('h2'); title.textContent = 'Your learning journey starts here.'; box.append(title);
+  if (typeof data.image === 'string' && data.image.startsWith('data:image/')) { const img = document.createElement('img'); img.src = data.image; img.alt = 'Your uploaded profile image'; box.append(img); }
+  const course = document.createElement('h3'); course.textContent = data.course; box.append(course);
+  const motivation = document.createElement('p'); motivation.textContent = data.motivation; box.append(motivation);
+  sessionStorage.removeItem('registrationData');
+ }
+} catch (error) { /* The class catalog remains available when browser storage is unavailable. */ }
+</script></body></html>

@@ -1,46 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Register</title>
-    <link rel="stylesheet" href="register.css">
-</head>
-<body>
-    <div class="register-container">
-        <h2>Registration Form</h2>
-        <form class="register-form" id="registrationForm">
-            <div class="form-group">
-                <label for="name">Name</label>
-                <input type="text" id="name" name="name" required>
-            </div>
-            <div class="form-group">
-                <label for="image">Upload Image</label>
-                <input type="file" id="image" name="image" accept="image/*" required>
-            </div>
-            <div class="form-group">
-                <label for="course">Select Course</label>
-                <select id="course" name="course" required>
-                    <option value="">Choose a course</option>
-                    <option value="Robotics">Robotics</option>
-                    <option value="Programming">Programming</option>
-                    <option value="Python">Python</option>
-                </select>
-            </div>
-            <div class="form-group">
-                <label for="password">Password</label>
-                <input type="password" id="password" name="password" >
-                <p id="passwordError" class="error-message"></p> <!-- Error message for password validation -->
-            </div>
-            <div class="form-group">
-                <label for="motivation">Motivation</label>
-                <textarea id="motivation" name="motivation" rows="4" ></textarea>
-            </div>
-            <button type="submit" class="submit-button">Submit</button>
-        </form>
-    </div>
-
-    <script>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#24483c"><meta name="description" content="Explore hands-on technology classes and take the next step in your learning journey with Level."><title>Register · Level</title><link rel="stylesheet" href="styles.css"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="header"><a class="brand" href="index.html" aria-label="Level home"><span class="brand-icon">l.</span>level<span class="brand-dot">/</span></a><nav aria-label="Main navigation"><a href="home.html">Explore classes</a><a class="nav-cta" href="register.html">Join the community <span aria-hidden="true">↗</span></a></nav></header><main id="main" class="registration-layout"><section class="registration-copy"><a class="back-link" href="home.html">← Back to classes</a><p class="eyebrow"><span></span> A LITTLE STEP. A NEW DIRECTION.</p><h1>Invest in<br>your next<br><em>“I made that.”</em></h1><p class="intro">You bring the ideas. We’ll help you find the skills. Tell us what you’d love to learn.</p><div class="registration-art" aria-hidden="true"><span>✳</span><p>Always a learner.<br>Always becoming.</p></div><p class="side-note">01 / CHOOSE A CLASS &nbsp; 02 / START YOUR JOURNEY</p></section><section class="registration-panel"><div class="panel-heading"><span class="small-index">MAKE IT HAPPEN / 02</span><span aria-hidden="true">↗</span></div><h2>Your next step.</h2><p>Fill in your details to register your interest.</p><form id="registrationForm"><div class="form-group"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Your full name" required></div><div class="form-group"><label for="image">Your photo <span class="label-hint">A face to go with the name</span></label><input type="file" id="image" name="image" accept="image/*" required></div><div class="form-group"><label for="course">What would you like to learn?</label><select id="course" name="course" required><option value="">Choose your course</option><option value="Robotics">Robotics</option><option value="Jungle">Jungle</option><option value="Figma">Figma</option><option value="Programming">Programming</option><option value="Algorithm">Algorithm</option><option value="Python">Python</option></select></div><div class="form-group"><label for="password">Password</label><input type="password" id="password" name="password" autocomplete="new-password" minlength="7" required aria-describedby="passwordHint passwordError"><p class="input-hint" id="passwordHint">Use at least 7 characters, including a number.</p><p id="passwordError" class="error-message" role="alert"></p></div><div class="form-group"><label for="motivation">What inspires you? <span class="label-hint">Optional</span></label><textarea id="motivation" name="motivation" rows="3" placeholder="Tell us what you’d love to create or learn…"></textarea></div><button class="button" type="submit">Take the next step <span>↗</span></button><p class="form-note">Your details are shown for this browser session only.</p></form></section></main><footer><a class="footer-brand" href="index.html">level /</a><span>A little curiosity. A whole lot of possibility.</span><a href="home.html">Keep learning ↗</a></footer>    <script>
         // Handle form submission
         document.getElementById('registrationForm').addEventListener('submit', function (event) {
             event.preventDefault(); // Prevent the form from submitting the traditional way
@@ -67,7 +26,7 @@
 
             // Check if password is at least 6 characters long
             if (password.length <= 6) {
-                passwordError.textContent = 'Password should be at six characters long.';
+                passwordError.textContent = 'Use at least 7 characters, including a number.';
                 isValid = false;
             }
 
@@ -110,5 +69,4 @@
             }
         });
     </script>
-</body>
-</html>
+<script>const selected = new URLSearchParams(location.search).get("course"); if (selected) document.getElementById("course").value = selected;</script></body></html>
